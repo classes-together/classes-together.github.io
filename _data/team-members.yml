@@ -104,3 +104,14 @@
   bio: >-
     Brycen is a senior Computer Science student at Old Dominion University. He received his Associate of Science in Computer Science from Prince George's Community College.
     Brycen is always eager to learn new technologies and improve his skills. Outside of school, he enjoys playing video games, playing his guitars, producing music, and spending time with friends and family.
+
+- name: Pratham Talati
+  role:
+  image:
+    path: /assets/team/pratham-talati.jpg
+  bio: >-
+    Pratham is a junior Computer Science student at Old Dominion University. He is interested in
+    software development, technology, and exploring how technology can be used to solve real-world
+    problems. Through his coursework and team projects, he is developing his programming,
+    problem-solving, and collaboration skills. Outside of school, he enjoys learning about
+    business, investing, emerging technologies, watching movies, and playing video games.
