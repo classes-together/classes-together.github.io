@@ -38,6 +38,8 @@ presentations:
     documents:
       - label: Iteration 1
         file: /assets/presentations/design-presentation.pdf
+      - label: Iteration 2
+        file: /assets/presentations/Team_Blue_Design_Iteration_2.pdf
 
 deliverables:
   - id: lab-outline
